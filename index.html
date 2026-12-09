@@ -125,6 +125,7 @@ button.textbtn:hover { color: var(--danger); }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 12px; margin-bottom: 12px; grid-auto-rows: 1fr; }
 .sug { transition: opacity .22s ease, transform .22s ease; }
 .sug.leaving { opacity: 0; transform: scale(.96) translateY(6px); }
+@media (max-width: 600px) { .sug .desc { display: none; } }
 .grid .sug { flex: none; padding: 12px; }
 .grid .sug .shot { margin: -12px -12px 8px; }
 .grid .sug h3 { font-size: 15px; }
