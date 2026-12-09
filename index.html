@@ -476,9 +476,9 @@ const card = (h, i, more) => `
     <span class="line">${line(h)}</span>
     <span class="line beds">${beds(h)}</span>
     ${more ? "" : `<p class="desc">${esc(h.desc)}</p>`}
-    <div class="money"><span class="total">${esc(h.total)}</span><span class="caption">${esc(h.terms)}</span></div>
     ${access(h)}
     ${more ? "" : chips(h)}
+    <div class="money"><span class="total">${esc(h.total)}</span><span class="caption">${esc(h.terms)}</span></div>
     <div class="verbs"><button class="textbtn rm" type="button" data-remove="${esc(h.n)}">Remove this</button><a class="btn" href="${url(h)}" target="_blank" rel="noopener">Open on ${esc(h.site || "Airbnb")}</a></div>
     <div class="fitfoot">${fit(h)}</div>
   </article>`;
