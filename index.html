@@ -209,6 +209,19 @@ button.btn { cursor: pointer; }
   .sug .verbs { margin-top: 0; align-self: end; }
 }
 #more { margin-top: 28px; }
+/* More options reads quieter than the top three: smaller cards, shorter photos, lighter type. */
+#more h2 { font-size: 15px; color: var(--ink-subtle); }
+@media (min-width: 1000px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; } }
+.grid .shot { aspect-ratio: 2 / 1; }
+.grid .sug { border-color: var(--line); padding: 10px; }
+.grid .sug .shot { margin: -10px -10px 6px; }
+.grid .sug .fitfoot { margin: 8px -10px -10px; padding: 6px 10px 8px; border-top-color: var(--line); }
+.grid .sug h3 { font-size: 14px; }
+.grid .sug .line, .grid .access, .grid .sug .caption { font-size: 12px; }
+.grid .sug .total { font-size: 14px; }
+.grid .sug .btn, .grid .sug .textbtn, .grid .fitd summary { font-size: 12px; }
+.grid .viewbtn { padding: 4px 8px; right: 8px; top: 8px; }
+.grid .sug .verbs { align-self: start; }
 </style>
 
 <div class="page">
